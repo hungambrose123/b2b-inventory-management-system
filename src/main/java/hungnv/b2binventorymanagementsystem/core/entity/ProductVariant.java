@@ -1,6 +1,6 @@
 package hungnv.b2binventorymanagementsystem.core.entity;
 
-import java.math.BigDecimal;
+
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -15,7 +15,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity
-@Table(name = "products")
+@Table(name = "product_variants")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -28,6 +28,10 @@ public class ProductVariant {
 	
 	@Column(name = "sku", nullable = false, unique = true, length = 50)
 	private String SKU;
-	@Column(name = "import_price", nullable = false, unique = false)
-	private BigDecimal importPrice;
+	@Column(name = "product_color", nullable = true, unique = false)
+	private String productColor;
+	@Column(name = "product_size", nullable = true, unique = false)
+	private String productSize;
+	@Column(name = "product_dimension", nullable = true, unique = false)
+	private String productDimension;
 }

@@ -33,6 +33,8 @@ public class Product {
 	private String productName;
 	@Column(name = "product_description", nullable = true, unique = false, length = 500)
 	private String productDescription;
+	@Column(name = "product_brand", nullable = true, unique = false, length = 500)
+	private String productBrand;
 	
 	@OneToMany(mappedBy = "product", cascade = CascadeType.ALL)
 	private List<Stock> stockDistributions = new ArrayList<>();
